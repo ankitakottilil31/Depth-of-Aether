@@ -1,0 +1,5 @@
+# Original build audit
+
+The expedition is composed in game.py. The player, enemies and item modules own gameplay state, dungeon.py carves and populates the seeded battlefield, and pathfinding.py handles BFS and sight lines. The simple screen system is in ui.py. Audio and local scores have separate modules. The workspace arrived without Git metadata or a Dungeon Architect mode.
+
+The legacy game draws the entire scene and HUD onto one 480 × 270 canvas. Its 16-pixel floor tiles and approximately 14-pixel character silhouettes occupy a small fraction of that frame. The carpet and floor motifs repeat across rooms. Wall tiles share one face, and the original sprites use the same upper-body pose throughout each walking cycle. Loot silhouettes read clearly at integer scale but lack material detail. The original portal is a small geometric motif enlarged for the menu. The tile-based fog and unoccluded additive blooms provide basic atmosphere but leave hard borders and large areas of flat darkness. The remaster keeps the movement and generation rules and replaces the presentation around them.
