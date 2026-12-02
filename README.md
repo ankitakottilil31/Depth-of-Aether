@@ -1,4 +1,4 @@
-# Dungeon Genesis: The Hollow Kingdom
+# Depths of Aether: The Hollow Kingdom
 
 A dark-fantasy roguelike built in Python and Pygame CE. Guide the Wayfarer through burial chambers, flooded ruins, arcane laboratories, and the Ember Forge. Read attack tells, claim the kingdom’s relics, and carry your score as deep as you can.
 
